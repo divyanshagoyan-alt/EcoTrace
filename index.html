@@ -218,14 +218,14 @@
                 
                 <div class="input-card glass">
                   <div class="input-label-area">
-                    <label for="input-transit">Weekly Public Transit Use (miles)</label>
-                    <span class="slider-value" id="val-transit">20</span>
+                    <label for="input-transit">Annual Public Transit Use (miles)</label>
+                    <span class="slider-value" id="val-transit">1,000</span>
                   </div>
-                  <input type="range" id="input-transit" min="0" max="200" step="5" value="20" class="slider-input">
+                  <input type="range" id="input-transit" min="0" max="10000" step="100" value="1000" class="slider-input">
                   <div class="slider-ticks">
                     <span>0</span>
-                    <span>100</span>
-                    <span>200</span>
+                    <span>5k</span>
+                    <span>10k</span>
                   </div>
                 </div>
                 
@@ -238,24 +238,24 @@
                 
                 <div class="input-card glass">
                   <div class="input-label-area">
-                    <label for="input-electricity">Monthly Electricity Bill ($)</label>
-                    <span class="slider-value" id="val-electricity">80</span>
+                    <label for="input-electricity">Monthly Electricity Use (kWh)</label>
+                    <span class="slider-value" id="val-electricity">500</span>
                   </div>
-                  <input type="range" id="input-electricity" min="0" max="500" step="10" value="80" class="slider-input">
+                  <input type="range" id="input-electricity" min="0" max="2000" step="50" value="500" class="slider-input">
                   <div class="slider-ticks">
-                    <span>$0</span>
-                    <span>$250</span>
-                    <span>$500</span>
+                    <span>0 kWh</span>
+                    <span>1000 kWh</span>
+                    <span>2000 kWh</span>
                   </div>
-                  <small class="input-help">Assuming average utility cost ($0.16 per kWh)</small>
+                  <small class="input-help">Typical household electricity consumption in kilowatt-hours</small>
                 </div>
                 
                 <div class="input-card glass">
                   <div class="input-label-area">
                     <label for="input-clean-energy">Clean / Renewable Energy Mix (%)</label>
-                    <span class="slider-value" id="val-clean-energy">20%</span>
+                    <span class="slider-value" id="val-clean-energy">0%</span>
                   </div>
-                  <input type="range" id="input-clean-energy" min="0" max="100" step="5" value="20" class="slider-input">
+                  <input type="range" id="input-clean-energy" min="0" max="100" step="5" value="0" class="slider-input">
                   <div class="slider-ticks">
                     <span>0%</span>
                     <span>50%</span>
@@ -265,24 +265,24 @@
                 
                 <div class="input-card glass">
                   <div class="input-label-area">
-                    <label for="input-gas">Monthly Natural Gas Bill ($)</label>
-                    <span class="slider-value" id="val-gas">40</span>
+                    <label for="input-gas">Monthly Natural Gas Use (therms)</label>
+                    <span class="slider-value" id="val-gas">30</span>
                   </div>
-                  <input type="range" id="input-gas" min="0" max="300" step="5" value="40" class="slider-input">
+                  <input type="range" id="input-gas" min="0" max="200" step="5" value="30" class="slider-input">
                   <div class="slider-ticks">
-                    <span>$0</span>
-                    <span>$150</span>
-                    <span>$300</span>
+                    <span>0 therms</span>
+                    <span>100 therms</span>
+                    <span>200 therms</span>
                   </div>
-                  <small class="input-help">Used for heating and cooking</small>
+                  <small class="input-help">Typical household natural gas consumption in therms</small>
                 </div>
                 
                 <div class="input-card glass">
                   <label for="input-household-size">Household Size (People)</label>
                   <div class="select-wrapper">
                     <select id="input-household-size" class="custom-select">
-                      <option value="1">1 Person (Single)</option>
-                      <option value="2" selected>2 People</option>
+                      <option value="1" selected>1 Person (Single)</option>
+                      <option value="2">2 People</option>
                       <option value="3">3 People</option>
                       <option value="4">4 People</option>
                       <option value="5">5+ People</option>
